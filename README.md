@@ -17,7 +17,7 @@
 
 Stop writing changelogs by hand. One command turns your git history into polished release notes — powered by OpenAI / DeepSeek / Anthropic / Ollama, and it **still works without any API key**.
 
-    npx ai-changelog --lang zh --write
+    npx github:stevengeyue/ai-changelog --lang zh --write
 
 > ⭐ Star it if you never want to write a changelog again → [github.com/stevengeyue/ai-changelog](https://github.com/stevengeyue/ai-changelog)
 
