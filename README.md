@@ -1,43 +1,61 @@
-# Hi, I'm Steven Ge
+<div align="center">
 
-I build practical Windows tools, workflow automation, and developer tooling.
+# 👋 Hi, I'm Steven Ge
 
-## Featured Projects
+### I build AI-powered developer tools & practical Windows utilities.
 
-### QuickCopyTool
+[![Visitor](https://komarev.com/ghpvc/?username=stevengeyue&color=blueviolet&style=flat)](https://github.com/stevengeyue)
+[![GitHub followers](https://img.shields.io/github/followers/stevengeyue?style=flat&logo=github&label=Followers)](https://github.com/stevengeyue)
 
-Windows one-click clipboard buttons utility built with PowerShell and WinForms.
+</div>
 
-[github.com/stevengeyue/quick_copy_tool](https://github.com/stevengeyue/quick_copy_tool)
+---
 
-### CodeGraph Impact
+## 🔥 Featured Project
 
-Turn git diffs into CodeGraph-powered impact reports, test suggestions, and AI-agent context packs.
+### [ai-changelog](https://github.com/stevengeyue/ai-changelog) — AI-powered release notes
 
-[github.com/stevengeyue/codegraph-impact](https://github.com/stevengeyue/codegraph-impact)
+Stop writing changelogs by hand. One command turns your git history into polished release notes — powered by OpenAI / DeepSeek / Anthropic / Ollama, and it **still works without any API key**.
 
-### TimeClicker
+    npx ai-changelog --lang zh --write
 
-Small Windows tray tool for recording the current time and copying it to the clipboard with one click.
+> ⭐ Star it if you never want to write a changelog again → [github.com/stevengeyue/ai-changelog](https://github.com/stevengeyue/ai-changelog)
 
-[github.com/stevengeyue/TimeClicker](https://github.com/stevengeyue/TimeClicker)
+---
 
-## Tech Stack
+## 🧰 More Projects
 
-PowerShell | C# | Python | TypeScript | Go | Git | GitHub Actions | WinForms
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**ai-changelog**](https://github.com/stevengeyue/ai-changelog) | AI changelog & release notes generator from git history | TypeScript |
+| [**TimeClicker**](https://github.com/stevengeyue/TimeClicker) | Windows tray tool: record & copy the current time with one click | Go |
+| [**quick_copy_tool**](https://github.com/stevengeyue/quick_copy_tool) | One-click clipboard buttons for Windows | PowerShell |
+| [**codegraph-impact**](https://github.com/stevengeyue/codegraph-impact) | Git-diff → AI agent impact reports & test suggestions | TypeScript |
+| [**UBA-EC-RecOpt**](https://github.com/stevengeyue/UBA-EC-RecOpt) | E-commerce recommendation via user behavior analysis | Python |
 
-## GitHub Stats
+## 🛠️ Tech Stack
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=stevengeyue&show_icons=true&theme=tokyonight)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=flat)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=flat)
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white&style=flat)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat)
+
+## 📊 GitHub Stats
+
+![Steven's GitHub stats](https://github-readme-stats.vercel.app/api?username=stevengeyue&show_icons=true&theme=tokyonight)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stevengeyue&layout=compact&theme=tokyonight)
 
-## About
+## 🚀 What I'm building
 
-- Focused on Windows desktop tooling and developer experience
-- I turn repetitive manual work into one-click tools
-- Prefer pragmatic, maintainable, and well-documented code
+- **AI developer tools** — tools that let AI (and you) work faster, like ai-changelog
+- **Windows productivity utilities** — turning repetitive manual work into one-click tools
+- **Agent-friendly workflows** — GitHub Actions + CLI tools that fit into AI agent pipelines
 
-## Connect
+## 📫 Connect
 
 - GitHub: [@stevengeyue](https://github.com/stevengeyue)
+- Email: [steven_ge_yue@126.com](mailto:steven_ge_yue@126.com)
