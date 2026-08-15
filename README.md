@@ -1,30 +1,42 @@
 # Hi, I'm Steven Ge
 
-I build practical Windows tools and workflow automation that make daily work faster.
+I build practical Windows tools, workflow automation, and developer tooling.
 
-## About
-
-- Focused on desktop tooling, automation, and developer experience
-- I turn repetitive manual work into one-click tools
-- I care about pragmatic, maintainable, and well-documented engineering
-
-## Featured Project
+## Featured Projects
 
 ### QuickCopyTool
 
-A lightweight Windows utility that converts frequently used text into one-click clipboard buttons. Built with PowerShell and WinForms, fully offline and easy to modify.
+Windows one-click clipboard buttons utility built with PowerShell and WinForms.
 
 [github.com/stevengeyue/quick_copy_tool](https://github.com/stevengeyue/quick_copy_tool)
 
-## GitHub Stats
+### CodeGraph Impact
 
-![Steven's GitHub stats](https://github-readme-stats.vercel.app/api?username=stevengeyue&show_icons=true&theme=tokyonight)
+Turn git diffs into CodeGraph-powered impact reports, test suggestions, and AI-agent context packs.
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stevengeyue&layout=compact&theme=tokyonight)
+[github.com/stevengeyue/codegraph-impact](https://github.com/stevengeyue/codegraph-impact)
+
+### TimeClicker
+
+Small Windows tray tool for recording the current time and copying it to the clipboard with one click.
+
+[github.com/stevengeyue/TimeClicker](https://github.com/stevengeyue/TimeClicker)
 
 ## Tech Stack
 
-PowerShell | C# | Python | Git | GitHub Actions | WinForms | Excel automation
+PowerShell | C# | Python | TypeScript | Go | Git | GitHub Actions | WinForms
+
+## GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=stevengeyue&show_icons=true&theme=tokyonight)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stevengeyue&layout=compact&theme=tokyonight)
+
+## About
+
+- Focused on Windows desktop tooling and developer experience
+- I turn repetitive manual work into one-click tools
+- Prefer pragmatic, maintainable, and well-documented code
 
 ## Connect
 
